@@ -91,4 +91,8 @@ with st.expander("Catatan metodologis ringkas"):
         "**validasi**, dievaluasi di **uji** (out-of-sample).\n"
         "- Halaman ini menampilkan **hasil pra-hitung** pada periode uji — tidak "
         "menghitung ulang model saat dibuka."
+<<<<<<< HEAD
     )
+=======
+    )
+>>>>>>> c080ad6 (perbaikan app.py + halaman interpretabilitas)

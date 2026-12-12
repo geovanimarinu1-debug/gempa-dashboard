@@ -9,7 +9,6 @@ import pandas as pd
 import plotly.express as px
 import plotly.graph_objects as go
 import streamlit as st
-
 sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
 
 from core import config as C
