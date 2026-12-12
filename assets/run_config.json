@@ -1,0 +1,52 @@
+{
+  "config_hash": "f725efc05258",
+  "config": {
+    "features": [
+      "earthquake_count",
+      "mean_depth",
+      "day_of_week",
+      "doy_sin",
+      "doy_cos",
+      "lat_norm",
+      "lon_norm",
+      "earthquake_count_lag_1",
+      "earthquake_count_lag_2",
+      "earthquake_count_lag_3",
+      "earthquake_count_lag_7",
+      "earthquake_count_lag_14",
+      "earthquake_count_lag_30",
+      "count_roll_mean_3",
+      "magnitude_roll_mean_3",
+      "count_roll_mean_7",
+      "magnitude_roll_mean_7",
+      "count_roll_mean_14",
+      "magnitude_roll_mean_14",
+      "count_roll_mean_30",
+      "magnitude_roll_mean_30",
+      "days_since_last_event",
+      "is_active",
+      "log_count",
+      "count_accel",
+      "log_days_since"
+    ],
+    "L": 30,
+    "pooling": "weighted",
+    "normalize": true,
+    "label_agg": "max",
+    "cw": "sqrt",
+    "cnn": [
+      32,
+      64
+    ],
+    "lstm": [
+      64,
+      32
+    ],
+    "lr": 0.0002,
+    "bs": 16,
+    "split": "temporal",
+    "train_range": "(None, 1574726400000000000)",
+    "val_range": "(1574985600000000000, 1654819200000000000)",
+    "test_range": "(1655078400000000000, 1734912000000000000)"
+  }
+}

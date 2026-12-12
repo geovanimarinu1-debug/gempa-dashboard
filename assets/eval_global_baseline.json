@@ -1,0 +1,17 @@
+{
+  "global": {
+    "n": 10197,
+    "positif": 6489,
+    "prevalensi": 0.6363636363636364,
+    "roc_auc": 0.7998557387715963,
+    "pr_auc": 0.8695062914048408,
+    "f1_05": 0.7586032814472023,
+    "brier": 0.1772100329399109
+  },
+  "baseline": {
+    "deskripsi": "laju kejadian VALIDATION per blok sebagai skor konstan",
+    "n": 10197,
+    "roc_auc": 0.7835375250423793,
+    "pr_auc": 0.8464121014327649
+  }
+}
