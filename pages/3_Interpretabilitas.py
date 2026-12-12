@@ -8,7 +8,6 @@ import numpy as np
 import pandas as pd
 import plotly.express as px
 import plotly.graph_objects as go
-import plotly.image as pimg  # noqa (tidak dipakai — agar jelas tak perlu TF)
 import streamlit as st
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
